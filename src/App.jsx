@@ -12,7 +12,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-bg-base font-sans text-text-primary">
       <Navbar />
-      <main className="pt-20">
+      <main className="pt-15">
         <Hero />
         <HowItWorks />
         <Stats />
